@@ -1,0 +1,23 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
+    groups:
+      actions: { patterns: ["*"] }
+  # GPUI is pinned and patched in vendor/, so it only moves by hand. Major
+  # versions too: the weekly security check says when one is needed.
+  - package-ecosystem: cargo
+    directory: /crates/traziel-gpui
+    schedule: { interval: monthly }
+    ignore:
+      - dependency-name: "gpui-pre*"
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+    groups:
+      cargo: { patterns: ["*"], update-types: [minor, patch] }
+  - package-ecosystem: npm
+    directories: [/, /prototypes/cine, /scripts/native-editor]
+    schedule: { interval: monthly }
+    groups:
+      npm: { patterns: ["*"], update-types: [minor, patch] }

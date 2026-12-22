@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- The T is one stroke that ends at a point: a line of work and where it lands. -->
+  <defs><linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a4bd0"/><stop offset="1" stop-color="#241d5c"/></linearGradient></defs>
+  <rect x="64" y="64" width="896" height="896" rx="208" fill="url(#t)"/>
+  <path d="M268 330H756M470 330V594Q470 726 602 726" fill="none" stroke="#fff" stroke-width="124" stroke-linecap="round" stroke-linejoin="round"/><circle cx="764" cy="726" r="76" fill="#ffb14a"/>
+</svg>

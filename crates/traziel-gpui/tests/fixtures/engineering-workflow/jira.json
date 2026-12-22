@@ -1,0 +1,120 @@
+{
+  "issues": [
+    {
+      "key": "PRJ-1",
+      "title": "Export the monthly report as CSV",
+      "status": "To Do",
+      "category": "new",
+      "assignee": "Ana Ruiz",
+      "updated": "2026-12-19T10:00:00.000+00:00",
+      "url": "https://example.atlassian.net/browse/PRJ-1",
+      "labels": ["reports", "csv"],
+      "links": [
+        { "relation": "is blocked by", "key": "PRJ-3", "title": "Stable report schema", "status": "In Progress", "done": false, "blocks_this": true },
+        { "relation": "relates to", "key": "PRJ-6", "title": "Report permissions", "status": "To Do", "done": false, "blocks_this": false }
+      ],
+      "description": "Finance needs the monthly report as a CSV file.\n\nAcceptance:\n- one row per order\n- decimal comma kept as in the source\n- file opens in Excel without a import wizard",
+      "comments": [
+        { "author": "Bo Lind", "body": "Please keep the header row, finance scripts depend on it.", "created": "2026-12-19T11:00:00.000+00:00" },
+        { "author": "Ana Ruiz", "body": "Waiting for the schema in PRJ-3 before I start.", "created": "2026-12-19T12:30:00.000+00:00" }
+      ]
+    },
+    {
+      "key": "PRJ-2",
+      "title": "Login fails after the session expires",
+      "status": "Code Review",
+      "category": "indeterminate",
+      "assignee": "Mara Voss",
+      "updated": "2026-12-20T09:00:00.000+00:00",
+      "url": "https://example.atlassian.net/browse/PRJ-2",
+      "labels": ["auth"],
+      "links": [],
+      "description": "After the session cookie expires the login form returns a blank page instead of the sign-in prompt.",
+      "comments": [
+        { "author": "Mara Voss", "body": "Fix is in review; the redirect loop came from the stale token.", "created": "2026-12-20T08:10:00.000+00:00" }
+      ]
+    },
+    {
+      "key": "PRJ-3",
+      "title": "Stable report schema",
+      "status": "In Progress",
+      "category": "indeterminate",
+      "assignee": "Ana Ruiz",
+      "updated": "2026-12-18T09:00:00.000+00:00",
+      "url": "https://example.atlassian.net/browse/PRJ-3",
+      "labels": [],
+      "links": [
+        { "relation": "blocks", "key": "PRJ-1", "title": "Export the monthly report as CSV", "status": "To Do", "done": false, "blocks_this": false }
+      ],
+      "description": "Freeze the column names and types of the monthly report.",
+      "comments": []
+    },
+    {
+      "key": "PRJ-4",
+      "title": "Remove the legacy discount endpoint",
+      "status": "Closed",
+      "category": "done",
+      "assignee": "Bo Lind",
+      "updated": "2026-12-17T09:00:00.000+00:00",
+      "url": "https://example.atlassian.net/browse/PRJ-4",
+      "labels": ["cleanup"],
+      "links": [],
+      "description": "The v1 discount endpoint has no callers left.",
+      "comments": [
+        { "author": "Bo Lind", "body": "Removed in release 4.2.", "created": "2026-12-17T08:00:00.000+00:00" }
+      ]
+    },
+    {
+      "key": "PRJ-5",
+      "title": "Investigate why the nightly export drops trailing zeros in the discount column when the locale uses a decimal comma and the job runs from the scheduler",
+      "status": "To Do",
+      "category": "new",
+      "assignee": null,
+      "updated": "2026-12-16T09:00:00.000+00:00",
+      "url": "https://example.atlassian.net/browse/PRJ-5",
+      "labels": ["bug"],
+      "links": [],
+      "description": "Reported by support: 12,50 appears as 12,5 in the nightly file.",
+      "comments": []
+    },
+    {
+      "key": "PRJ-6",
+      "title": "Report permissions",
+      "status": "Waiting for customer",
+      "category": "indeterminate",
+      "assignee": "Sam Okoro",
+      "updated": "2026-12-15T09:00:00.000+00:00",
+      "url": "https://example.atlassian.net/browse/PRJ-6",
+      "labels": [],
+      "links": [],
+      "description": "",
+      "comments": []
+    },
+    {
+      "key": "PRJ-7",
+      "title": "Refund note wording",
+      "status": "Done",
+      "category": "done",
+      "assignee": "Sam Okoro",
+      "updated": "2026-12-14T09:00:00.000+00:00",
+      "url": "https://example.atlassian.net/browse/PRJ-7",
+      "labels": [],
+      "links": [],
+      "description": "Legal approved the wording.",
+      "comments": []
+    },
+    {
+      "key": "OTHER-1",
+      "title": "A task of another Jira project",
+      "status": "To Do",
+      "category": "new",
+      "assignee": null,
+      "updated": "2026-12-14T09:00:00.000+00:00",
+      "url": "https://example.atlassian.net/browse/OTHER-1",
+      "labels": [],
+      "links": [],
+      "description": "",
+      "comments": []
+    }
+  ]
+}

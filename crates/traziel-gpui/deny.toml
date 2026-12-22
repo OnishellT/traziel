@@ -1,0 +1,9 @@
+# cargo-deny: known vulnerabilities and unexpected sources. Run in CI (security.yml).
+[advisories]
+ignore = [
+  { id = "RUSTSEC-2026-0543", reason = "chrono is unmaintained, not vulnerable; GPUI depends on it too" },
+]
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"

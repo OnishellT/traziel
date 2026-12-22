@@ -1,0 +1,31 @@
+[
+  {
+    "id": "i1-examples",
+    "requirement": "I1",
+    "level": "property",
+    "method": "examples",
+    "claim": "A discount never makes the total negative or larger than it was.",
+    "assumptions": ["The total is a whole number of cents, 0 or more.", "The percent is 0 or more."],
+    "statement": "formal/statement.md",
+    "tool": "node",
+    "version_args": ["--version"],
+    "command": "node --test --test-reporter=tap formal/examples.test.mjs",
+    "inputs": ["formal", "src"]
+  },
+  {
+    "id": "i1-proof",
+    "requirement": "I1",
+    "level": "proof",
+    "method": "proof",
+    "claim": "A discount never makes the total larger than it was.",
+    "assumptions": ["The percent is at most 100.", "The total is at most 1,000,000,000 cents."],
+    "statement": "formal/statement.md",
+    "pin": "dc78f8be6fc6e1d2",
+    "tool": "verus",
+    "version_args": ["--version"],
+    "command": "verus formal/discount_proof.rs",
+    "sources": ["formal/discount_proof.rs"],
+    "proves": ["discount"],
+    "escape_hatches": ["admit", "assume", "assume_specification", "external_body", "external"]
+  }
+]

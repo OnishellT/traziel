@@ -1,0 +1,8 @@
+# The same bytes on every platform: tests embed and compare these files.
+* text=auto eol=lf
+
+# Shell scripts are also embedded in the desktop app and sent to Unix hosts.
+*.sh text eol=lf
+
+# Signature verification requires identical package bytes on every platform.
+crates/traziel-core/src/app_update/fixtures/package.txt text eol=lf

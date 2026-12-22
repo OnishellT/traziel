@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- One colour, for the menu bar. -->
+  <g transform="translate(-216 -239) scale(1.42)"><path d="M268 330H756M470 330V594Q470 726 602 726" fill="none" stroke="#000" stroke-width="124" stroke-linecap="round" stroke-linejoin="round"/><circle cx="764" cy="726" r="76" fill="#000"/></g>
+</svg>

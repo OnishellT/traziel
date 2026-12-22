@@ -1,0 +1,9 @@
+[extend]
+useDefault = true
+
+# Invented values that tests compare with.
+[[allowlists]]
+paths = [
+  '''crates/mobile-link/tests/fixtures/legacy-identity\.json$''',
+  '''crates/traziel-core/src/trazo/tests\.rs$''',
+]

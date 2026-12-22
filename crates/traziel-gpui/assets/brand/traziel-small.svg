@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- The same mark for 32 px and below: a full tile and a heavier stroke. -->
+  <defs><linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a4bd0"/><stop offset="1" stop-color="#241d5c"/></linearGradient></defs>
+  <rect width="1024" height="1024" rx="220" fill="url(#t)"/>
+  <g transform="translate(-102.4 -121.6) scale(1.2)"><path d="M268 330H756M470 330V594Q470 726 602 726" fill="none" stroke="#fff" stroke-width="128" stroke-linecap="round" stroke-linejoin="round"/><circle cx="770" cy="726" r="80" fill="#ffb14a"/></g>
+</svg>
